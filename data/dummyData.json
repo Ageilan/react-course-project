@@ -1,0 +1,32 @@
+    {
+    "courses" : [
+        {
+            "id": 1,
+            "name": "HTML",
+            "price": 199,
+            "image": "http://localhost:3000/assets/GUVI.png",
+            "rating": 5
+        },
+        {
+            "id": 2,
+            "name": "CSS",
+            "price": 199,
+            "image": "http://localhost:3000/assets/CSS.jpg",
+            "rating": 5
+        },
+        {
+            "id": 3,
+            "name": "JAVA",
+            "price": 999,
+            "image": "http://localhost:3000/assets/java.png",
+            "rating": 5
+        },
+        {
+            "id": 4,
+            "name": "JS",
+            "price": 499,
+            "image": "http://localhost:3000/assets/java.png",
+            "rating": 4
+        }
+    ]
+}
